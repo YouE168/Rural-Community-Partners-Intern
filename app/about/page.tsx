@@ -3,7 +3,8 @@ import Footer from "@/components/footer";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { Users, Target, Heart, Zap } from "lucide-react";
+import { Users, Target, Heart, Zap, Mic } from "lucide-react";
+import Image from "next/image";
 
 const coreValues = [
   {
@@ -30,13 +31,6 @@ const coreValues = [
     description:
       "We focus on sustainable solutions that create long-term opportunity and prosperity.",
   },
-];
-
-const team = [
-  { name: "Director", role: "Executive Leadership" },
-  { name: "Program Manager", role: "Community Programs" },
-  { name: "Regional Coordinator", role: "Southeast Kansas Operations" },
-  { name: "Advisor", role: "Strategic Guidance" },
 ];
 
 export default function AboutPage() {
@@ -167,8 +161,8 @@ export default function AboutPage() {
                   idx === 0
                     ? "bg-primary/5 border-primary/30"
                     : idx === 1
-                    ? "bg-secondary/5 border-secondary/30"
-                    : "bg-accent/5 border-accent/30"
+                      ? "bg-secondary/5 border-secondary/30"
+                      : "bg-accent/5 border-accent/30"
                 }`}
               >
                 <h3 className="text-2xl font-bold text-foreground mb-3">
@@ -183,8 +177,8 @@ export default function AboutPage() {
                           idx === 0
                             ? "text-primary"
                             : idx === 1
-                            ? "text-secondary"
-                            : "text-accent"
+                              ? "text-secondary"
+                              : "text-accent"
                         }`}
                       >
                         ✓
@@ -237,6 +231,122 @@ export default function AboutPage() {
                 <p className="text-muted-foreground">{item.desc}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Leadership Section */}
+      <section className="w-full py-16 sm:py-20 md:py-24 bg-background">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">
+              Our Leadership
+            </h2>
+            <p className="text-lg text-muted-foreground">
+              Meet the people guiding our mission forward
+            </p>
+          </div>
+
+          <div className="grid lg:grid-cols-3 gap-8 items-start">
+            {/* Headshot Column - Centered with object-position to prevent cropping */}
+            <div className="flex justify-center lg:justify-center">
+              <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-primary/20 shadow-xl">
+                <Image
+                  src="/Jody-headshot.jpg"
+                  alt="Jody Love, President & CEO of Rural Community Partners"
+                  fill
+                  className="object-cover object-top"
+                  style={{ objectPosition: "50% 15%" }}
+                  priority
+                />
+              </div>
+            </div>
+
+            {/* Bio Column */}
+            <div className="lg:col-span-2">
+              <div className="mb-4">
+                <h3 className="text-2xl md:text-3xl font-bold text-foreground">
+                  Jody Love, MBA, BSW
+                </h3>
+                <p className="text-xl text-primary font-semibold mt-1">
+                  President & CEO, Rural Community Partners and The Healthy
+                  Bourbon County Action Team
+                </p>
+              </div>
+
+              <div className="prose prose-lg max-w-none text-muted-foreground space-y-4">
+                <p>
+                  Jody Love is a rural community strategist, entrepreneur, and
+                  nonprofit leader dedicated to creating opportunity in places
+                  that are too often overlooked. As President and CEO of Rural
+                  Community Partners and The Healthy Bourbon County Action Team,
+                  she works across Southeast Kansas to strengthen communities,
+                  expand economic mobility, and build the partnerships needed to
+                  tackle complex challenges.
+                </p>
+                <p>
+                  Over the past decade, Jody has helped secure and manage
+                  millions of dollars in public and private investment
+                  supporting entrepreneurship, workforce development, housing,
+                  transportation, food access, community health, and
+                  quality-of-life initiatives. Under her leadership, Rural
+                  Community Partners has grown into a regional intermediary
+                  serving communities across Southeast Kansas by connecting
+                  local leaders with resources, funding, technical assistance,
+                  and one another.
+                </p>
+                <p>
+                  Known for her ability to bring together partners from
+                  different sectors and perspectives, Jody has helped launch
+                  regional leadership networks, entrepreneurship initiatives,
+                  community coalitions, and innovative place-based projects that
+                  improve outcomes for rural residents. Her work focuses on
+                  helping communities identify their strengths, align around a
+                  shared vision, and build sustainable systems that create
+                  long-term impact.
+                </p>
+                <p>
+                  Prior to her current role, Jody served in economic
+                  development, rural healthcare, and social work, experiences
+                  that continue to shape her practical and people-centered
+                  approach to leadership. She holds a Bachelor of Social Work
+                  and a Master of Business Administration and has been
+                  recognized by the Kansas Governor&apos;s Council on Wellness
+                  and the Kansas State of Wellness for her leadership and
+                  contributions to community health.
+                </p>
+                <p>
+                  Jody believes the future of rural communities will be built
+                  through relationships, trust, and local leadership. Her
+                  passion is helping communities create the conditions where
+                  people, businesses, and families can thrive.
+                </p>
+
+                {/* Speaking Engagements - Displayed Directly on Page */}
+                <div className="pt-6 mt-4 border-t border-primary/20">
+                  <div className="flex items-center gap-2 mb-4">
+                    <Mic className="h-5 w-5 text-primary" />
+                    <h4 className="text-xl font-semibold text-foreground">
+                      Speaking Engagements & Featured Talks
+                    </h4>
+                  </div>
+                  <ul className="space-y-2 ml-6">
+                    <li className="text-muted-foreground flex items-start gap-2">
+                      <span className="text-primary font-bold">•</span>
+                      <span>Kansas Rural Health Conference</span>
+                    </li>
+                    <li className="text-muted-foreground flex items-start gap-2">
+                      <span className="text-primary font-bold">•</span>
+                      <span>SEKS Regional Leadership Summit</span>
+                    </li>
+                    <li className="text-muted-foreground flex items-start gap-2">
+                      <span className="text-primary font-bold">•</span>
+                      <span>Kansas Governor&apos;s Wellness Conference</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
