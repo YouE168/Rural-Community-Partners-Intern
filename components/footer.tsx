@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Facebook, Instagram, Linkedin } from "lucide-react";
+import Image from "next/image";
 
 export default function Footer() {
   return (
@@ -13,7 +14,6 @@ export default function Footer() {
               Empowering rural communities and entrepreneurs in Southeast Kansas
               through support, mentorship, and collaboration.
             </p>
-            {/* Social Media Links */}
             <div className="flex gap-4">
               <Link
                 href="https://www.facebook.com/profile.php?id=61554600895581"
@@ -152,6 +152,37 @@ export default function Footer() {
                 </Link>
               </li>
             </ul>
+          </div>
+        </div>
+
+        {/* KMI Partner Section - Clean Glow Effect (No Background) */}
+        <div className="border-t border-primary-foreground/20 pt-8 mb-8">
+          <div className="flex flex-col items-center justify-center gap-4">
+            <p className="text-sm text-primary-foreground/60 font-medium uppercase tracking-wider">
+              In Partnership With
+            </p>
+            <a
+              href="https://www.kansasmicrointerns.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group relative transition-transform duration-300 hover:scale-105"
+            >
+              {/* Glow effect behind the logo */}
+              <div className="absolute -inset-4 bg-gradient-to-r from-secondary/30 to-primary/30 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+
+              {/* Logo - no background square */}
+              <div className="relative">
+                <Image
+                  src="/KMI-logo.jpg"
+                  alt="Kansas Micro-Internships Logo"
+                  width={180}
+                  height={60}
+                  className="h-12 w-auto"
+                  priority
+                  unoptimized
+                />
+              </div>
+            </a>
           </div>
         </div>
 
