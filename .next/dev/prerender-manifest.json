@@ -1,11 +1,1 @@
-{
-  "version": 4,
-  "routes": {},
-  "dynamicRoutes": {},
-  "notFoundRoutes": [],
-  "preview": {
-    "previewModeId": "3930790ab25dce333b63fd3b20d816f6",
-    "previewModeSigningKey": "af7e082245be703036aafd940a6dc3def521a3c7cad3cde51f6aee73d3afe379",
-    "previewModeEncryptionKey": "692744a001c9311fa18fb55697d6da669aeaab7a8734dad44e35dedee8ba0068"
-  }
-}
+{"version":4,"routes":{"/programs/entrepreneur-council":{},"/programs/mentorship":{},"/programs/local-action-teams":{},"/programs/board-members":{}},"dynamicRoutes":{"/programs/[slug]":{"dataRoute":null,"dataRouteRegex":null,"fallback":null,"fallbackRevalidate":false,"fallbackSourceRoute":"/programs/[slug]","routeRegex":"^\\/programs\\/([^/]+?)(?:\\/)?$","allowHeader":[]}},"notFoundRoutes":[],"preview":{"previewModeId":"e08770fe0c9e3d6322fee512dc921c62","previewModeSigningKey":"dae0a4e6918c017eca80489ca7e7fbae23a1c94c2ba8139ddd44a1fc789b8e8e","previewModeEncryptionKey":"05f3ee9a056c52c71356c0451a36784b08142bd2af85efdb73331a079660fed3"}}
