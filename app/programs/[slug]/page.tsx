@@ -230,13 +230,15 @@ const programDetails: {
         image: "/NacyBrown-headshot.jpg",
       },
       {
-        name: "Coming Soon",
-        business: "Bourbon County",
+        name: "Frankie Elder-Reedy",
+        business: "Founder & CEO, WRAX",
         icon: "👤",
+        image: "/FrankieElderReedy-headshot.jpg",
+        role: "Linn County Representative",
       },
       {
         name: "Coming Soon",
-        business: "Labette County",
+        business: "Bourbon County",
         icon: "👤",
       },
     ],
